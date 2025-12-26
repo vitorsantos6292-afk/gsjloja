@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GSJ TEC - Vendemos a Solução</title>
+
+  <style>
+    :root {
+      --preto: #0b0b0b;
+      --dourado: #d4af37;
+      --cinza: #1c1c1c;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      background: var(--preto);
+      color: #fff;
+      line-height: 1.6;
+    }
+
+    header {
+      background: linear-gradient(135deg, #000, #222);
+      padding: 30px 20px;
+      text-align: center;
+      border-bottom: 2px solid var(--dourado);
+    }
+
+    header h1 {
+      color: var(--dourado);
+      font-size: 2.5rem;
+      letter-spacing: 2px;
+    }
+
+    header p {
+      margin-top: 10px;
+      font-style: italic;
+      color: #ccc;
+    }
+
+    nav {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      background: var(--cinza);
+      padding: 15px;
+    }
+
+    nav a {
+      color: #fff;
+      text-decoration: none;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    nav a:hover {
+      color: var(--dourado);
+    }
+
+    section {
+      padding: 50px 20px;
+      max-width: 1100px;
+      margin: auto;
+    }
+
+    section h2 {
+      color: var(--dourado);
+      margin-bottom: 20px;
+      text-align: center;
+    }
+
+    .servicos {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: var(--cinza);
+      padding: 25px;
+      border-radius: 10px;
+      border: 1px solid #333;
+      transition: transform 0.3s, border 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+      border-color: var(--dourado);
+    }
+
+    .card h3 {
+      color: var(--dourado);
+      margin-bottom: 10px;
+    }
+
+    .btn {
+      display: inline-block;
+      margin-top: 20px;
+      padding: 12px 25px;
+      background: var(--dourado);
+      color: #000;
+      font-weight: bold;
+      text-decoration: none;
+      border-radius: 30px;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      background: #b8962e;
+    }
+
+    footer {
+      background: #000;
+      text-align: center;
+      padding: 20px;
+      border-top: 2px solid var(--dourado);
+    }
+
+    footer p {
+      font-size: 0.9rem;
+      color: #aaa;
+    }
+
+    /* Animação simples */
+    .fade-in {
+      animation: fade 1.2s ease-in-out;
+    }
+
+    @keyframes fade {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+      /* RESPONSIVO MOBILE */
+    @media (max-width: 768px) {
+      header h1 { font-size: 2rem; }
+      nav { flex-direction: column; gap: 10px; }
+      section { padding: 30px 15px; }
+      .servicos { grid-template-columns: 1fr; }
+      .card { padding: 20px; }
+      .btn { width: 100%; max-width: 300px; }
+    }
+  </style>
+</head>
+<body>
+
+  <header class="fade-in">
+    <img src="logo-gsjtec.png" alt="Logo GSJ TEC" style="max-width:180px; margin-bottom:15px;">
+    <h1>GSJ TEC</h1>
+    <p>Vendemos a solução</p>
+  </header>
+
+  <nav>
+    <a href="#sobre">Sobre</a>
+    <a href="#servicos">Serviços</a>
+    <a href="#contato">Contato</a>
+  </nav>
+
+  <section class="fade-in" style="text-align:center; padding-top:60px;">
+    <img src="manutencao.png" alt="Manutenção de Computadores" style="max-width:420px; width:90%; margin-bottom:25px;">
+    <h2 style="color:var(--dourado);">Especialistas em Soluções Tecnológicas</h2>
+    <p style="max-width:800px; margin:20px auto; color:#ccc;">
+      Atuamos com manutenção, reparo e montagem de computadores e notebooks,
+      oferecendo soluções rápidas, eficientes e confiáveis.
+    </p>
+    <a class="btn" href="#contato">Solicitar Orçamento</a>
+  </section>
+
+  <section id="sobre" class="fade-in">
+    <h2>Quem Somos</h2>
+    <p style="text-align:center; max-width:800px; margin:auto;">
+      A <strong>GSJ TEC</strong> é uma loja localizada em <strong>Salvador - BA</strong>, especializada em montagem e manutenção de computadores e notebooks.
+      Nosso compromisso é entregar soluções rápidas, confiáveis e de qualidade para nossos clientes.
+    </p>
+  </section>
+
+  <section id="servicos" class="fade-in">
+    <h2>Serviços a Domicílio</h2>
+    <p style="text-align:center; max-width:800px; margin:0 auto 40px; color:#ccc;">
+      Atendemos notebooks e computadores com soluções completas, rápidas e eficientes.
+    </p>
+
+    <div class="servicos">
+      <div class="card">
+        <h3>Montagem</h3>
+        <p>Montagem profissional de computadores conforme sua necessidade.</p>
+      </div>
+      <div class="card">
+        <h3>Manutenção</h3>
+        <p>Correção de falhas, limpeza, troca de peças e otimização.</p>
+      </div>
+      <div class="card">
+        <h3>Formatação</h3>
+        <p>Formatação com instalação segura do sistema operacional.</p>
+      </div>
+      <div class="card">
+        <h3>Atualização</h3>
+        <p>Atualização de software e hardware para melhor desempenho.</p>
+      </div>
+      <div class="card">
+        <h3>Pacote Office</h3>
+        <p>Instalação e configuração do pacote Office completo.</p>
+      </div>
+      <div class="card">
+        <h3>Outros Serviços</h3>
+        <p>Soluções personalizadas conforme a sua necessidade.</p>
+      </div>
+    </div>
+
+    <p style="text-align:center; margin-top:40px; font-weight:bold; color:#fff;">
+      Não passe mais <span style="color:red;">sufoco</span>, solicite seu orçamento!
+    </p>
+  </section>
+
+  <section id="contato" class="fade-in" style="text-align:center;">
+    <h2>Fale Conosco</h2>
+    <p>Entre em contato e deixe a solução com a GSJ TEC.</p>
+    <a class="btn" href="https://wa.me/55XXXXXXXXXXX" target="_blank">Chamar no WhatsApp</a>
+  </section>
+
+  <footer>
+    <p>© 2025 - GSJ TEC | Salvador - BA</p>
+  </footer>
+
+  <!-- Botão WhatsApp Flutuante -->
+  <a href="https://wa.me/5571984530017?text=Olá,%20vim%20pelo%20site%20da%20GSJ%20TEC%20e%20gostaria%20de%20um%20orçamento." 
+     target="_blank" 
+     style="position:fixed; bottom:20px; right:20px; background:#25D366; color:#fff; 
+            padding:15px 18px; border-radius:50px; text-decoration:none; font-weight:bold; 
+            box-shadow:0 0 15px rgba(0,0,0,0.4); z-index:1000;">
+    💬 WhatsApp
+  </a>
+
+</body>
+</html>
